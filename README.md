@@ -20,7 +20,7 @@ high-impact initiatives across the stack.
 Most of my work lives in private repositories, so this profile is quieter than the day-to-day.
 A couple of things that are public:
  
-- **[cwt](https://github.com/aschreifels/cwt)** — git worktrees with full dev environments in a single command.
+- **[mindmeld](https://github.com/aschreifels/homebrew-mindmeld)** — two minds, one accreting memory: a plain-markdown knowledge base you own, plus the engine and rituals that keep it fed from your agent sessions.
 - **[dotfiles](https://github.com/aschreifels/dotfiles)** — chezmoi-managed, zero-to-productive system setup.
 ### Toolbox
  
